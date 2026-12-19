@@ -1,0 +1,39 @@
+﻿# Secrets & personal data (NEVER push)
+fiora_config.json
+contacts.json
+about_me.txt
+fiora_memory.json
+fish_voice_cache.json
+.env
+
+# Private chats & Google Takeout
+chat_reader*.html
+chat_until_*
+old_chat_archive.jsonl
+readable_chats/
+takeout-*.zip
+
+# Browser sessions & cookies
+fiora_browser_profile/
+
+# Voice recordings, models & temp media
+recordings/
+kitsumate_onnx/
+sfx/
+*.wav
+*.mp3
+*.safetensors
+*.pt
+screenshot_*.png
+
+# Python env, logs & old manual backups
+nano_env/
+__pycache__/
+*.pyc
+*.log
+*.bak
+*.pocket_backup
+
+*_bak
+
+providers_secrets.json

@@ -1,0 +1,93 @@
+{
+  "study mode": {
+    "reply": "Study mode active. Distractions closed, brightness and volume dialed in, and a 50-minute focus timer is running.",
+    "actions": [
+      {
+        "type": "close_app",
+        "target": "Minecraft"
+      },
+      {
+        "type": "close_app",
+        "target": "Discord"
+      },
+      {
+        "type": "setting",
+        "setting": "brightness",
+        "value": "70"
+      },
+      {
+        "type": "setting",
+        "setting": "volume",
+        "value": "35"
+      },
+      {
+        "type": "open_url",
+        "target": "https://www.pw.live"
+      },
+      {
+        "type": "timer",
+        "minutes": 50,
+        "label": "JEE Study Block"
+      }
+    ]
+  },
+  "gaming mode": {
+    "reply": "Gaming mode on. Performance boosted and launching Minecraft.",
+    "actions": [
+      {
+        "type": "setting",
+        "setting": "power_plan",
+        "value": "high_performance"
+      },
+      {
+        "type": "setting",
+        "setting": "volume",
+        "value": "70"
+      },
+      {
+        "type": "open_app",
+        "target": "Minecraft"
+      }
+    ]
+  },
+  "chill mode": {
+    "reply": "Chill mode on. Dark mode active, lights dimmed, volume relaxed.",
+    "actions": [
+      {
+        "type": "setting",
+        "setting": "dark_mode",
+        "value": "on"
+      },
+      {
+        "type": "setting",
+        "setting": "brightness",
+        "value": "45"
+      },
+      {
+        "type": "setting",
+        "setting": "volume",
+        "value": "40"
+      }
+    ]
+  },
+  "night mode": {
+    "reply": "Night mode on. Screen dimmed and dark mode locked in.",
+    "actions": [
+      {
+        "type": "setting",
+        "setting": "dark_mode",
+        "value": "on"
+      },
+      {
+        "type": "setting",
+        "setting": "brightness",
+        "value": "25"
+      },
+      {
+        "type": "setting",
+        "setting": "volume",
+        "value": "25"
+      }
+    ]
+  }
+}
